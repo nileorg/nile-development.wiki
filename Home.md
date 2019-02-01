@@ -1,3 +1,4 @@
+# What is Nile?
 Nile is a decentralized and commission-free shopping platform that promotes local economies. All the money you pay for goods or services goes directly to the seller. Nile is made to be, as far as possible, similar to the online shops you are already using. So, when you search for something, you will not even notice that you are using a decentralized system.
 
 Not only on Nile will you find general goods, but also general services like car sharing. By using Nile you can create your own business employing a set of predefined components. For example, let’s imagine that John has a huge washing machine at home. With Nile, he can start a laundry business just by creating his online store. He may decide to use a timer component, so that his clients can keep track of their dirty laundry status. He may also add a map component in order for customers to know where John is when he is delivering the laundry.
@@ -7,3 +8,6 @@ We think that there are too many blockchain projects around, and people are ofte
 Every aspect of Nile will be customizable, the seller decides his/her payment and delivery methods.
 
 Nile is a federation of ecommerces: we propose a standard way to publish store information on distributed filesystems. If you already have a store on an external platform you are able to join the Nile network.
+
+# Lets get started!
+First you need to understand how the Nile architecture works, [learn more here!](https://github.com/nileorg/nile-development/wiki/Architecture)
