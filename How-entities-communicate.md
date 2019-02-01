@@ -113,4 +113,4 @@ http.to('https://nodedomain.com/', 'instance.to.node', 'registered', { success: 
 External ecommerces can join Nile. If an ecommerce has existing APIs then the communication occours following the specifications of the ecommerce's APIs.
 
 # Next
-Learn how entities save information in the decentralized storage
+Learn how entities save information in the decentralized storage [here](https://github.com/nileorg/nile-development/wiki/How-entities-communicate).
