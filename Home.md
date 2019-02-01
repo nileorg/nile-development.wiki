@@ -10,4 +10,4 @@ Every aspect of Nile will be customizable, the seller decides his/her payment an
 Nile is a federation of ecommerces: we propose a standard way to publish store information on distributed filesystems. If you already have a store on an external platform you are able to join the Nile network.
 
 # Lets get started!
-First you need to understand how the Nile architecture works, [learn more here!](https://github.com/nileorg/nile-development/wiki/Architecture)
+First you need to understand how the Nile architecture works, [learn more here](https://github.com/nileorg/nile-development/wiki/Architecture)!
