@@ -24,4 +24,4 @@ In the following image you can see an instance publishing a message to a generic
 
 ![communication](https://raw.githubusercontent.com/nileorg/nile-specifications/master/assets/3-communication.png)
 
-If you want to learn more about the communication, go to the [next section](https://github.com/nileorg/nile-development/wiki/How-entities-communicate)!
+If you want to learn more about how entities communicate, go to the [next section](https://github.com/nileorg/nile-development/wiki/How-entities-communicate)!
