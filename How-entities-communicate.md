@@ -111,3 +111,6 @@ http.to('https://nodedomain.com/', 'instance.to.node', 'registered', { success: 
 
 ## Non-standard communication
 External ecommerces can join Nile. If an ecommerce has existing APIs then the communication occours following the specifications of the ecommerce's APIs.
+
+# Next
+Learn how entities save information in the decentralized storage
