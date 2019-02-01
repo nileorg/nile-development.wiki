@@ -23,3 +23,5 @@ The communication between nodes, clients and instances is protocol agnostic, it 
 In the following image you can see an instance publishing a message to a generic channel, from the instance point of view, it is as simple as toAllEntities(“hello!”) but under the hood the message is being listened by entities from different protocols, you can visualize each protocol as every single pipe inside the big pipe that groups them all.
 
 ![communication](https://raw.githubusercontent.com/nileorg/nile-specifications/master/assets/3-communication.png)
+
+If you want to learn more about the communication, go to the [next section](https://github.com/nileorg/nile-development/wiki/How-entities-communicate)!
