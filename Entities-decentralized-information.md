@@ -61,8 +61,8 @@ Lets make an example: A node creates a component of type "product":
 Then, this json is published in a decentralized storage. "type" and "name" are two permanent properties, their value changes only when the node decides to replace its "components" file.
 The "quantity" property is set initally to 0, this property is not filled directly in the decentralized storage. The value is asked by the client to the node once the component is translated into UI.
 
-**Instance**
+## Instance
 The only information published by the instance on a decentralized storage is the list of its nodes. Every time a new node changes or joins the instance, a new list is published.
 
-**Client**
+## Client
 The client doesn't save anything in a decentralized way.
