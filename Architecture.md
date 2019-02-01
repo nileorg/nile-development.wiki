@@ -1,4 +1,4 @@
-## Architecture
+# Entities
 
 ![entities](https://raw.githubusercontent.com/nileorg/nile-specifications/master/assets/1-entities.png)
 
