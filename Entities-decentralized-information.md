@@ -44,23 +44,6 @@ Finally, following the unique identifier of "node1" we should get the node_infor
 ## Node
 The node saves its components in a decentralized storage. We will cover what components are and how they works in the next section.
 
-### Permanent and dynamic information
-
-Briefly components are composed by properties, these are declared and saved into files saved on a decentralized storage. Later, the properties values can change, but the change is not saved in the decentralized storage. 
-
-**Dynamic properties** are filled only when the component is parsed by the client. From the other hand, the value of **permanent properties** is filled directly in the file saved in a decentralized storage.
-
-Lets make an example: A node creates a component of type "product":
-```json
-{
-  "type": "product",
-  "name": "Pizza",
-  "quantity": 0,
-}
-```
-Then, this json is published in a decentralized storage. "type" and "name" are two permanent properties, their value changes only when the node decides to replace its "components" file.
-The "quantity" property is set initally to 0, this property is not filled directly in the decentralized storage. The value is asked by the client to the node once the component is translated into UI.
-
 ## Instance
 The only information published by the instance on a decentralized storage is the list of its nodes. Every time a new node changes or joins the instance, a new list is published.
 
