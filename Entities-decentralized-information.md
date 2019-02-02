@@ -66,3 +66,6 @@ The only information published by the instance on a decentralized storage is the
 
 ## Client
 The client doesn't save anything in a decentralized way.
+
+# Next
+In the next section we will cover how components work. [Go ahead](https://github.com/nileorg/nile-development/wiki/Components)!
