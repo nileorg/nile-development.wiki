@@ -1,5 +1,5 @@
-# Documentation
-## Basic concepts
+## Documentation
+### Basic concepts
 1. [Introduction](https://github.com/nileorg/nile-development/wiki)
 2. [Architecture](https://github.com/nileorg/nile-development/wiki/Architecture)
 3. [How entities communicate](https://github.com/nileorg/nile-development/wiki/How-entities-communicate)
