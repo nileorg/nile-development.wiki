@@ -54,7 +54,7 @@ A node publishes the following components
 
 When the client parse this components into UI it will be presented something like this:
 
-[image]
+![Components UI](https://github.com/nileorg/nile-specifications/raw/master/assets/components.jpg)
 
 When the "input_hello" is filled with text its state updates.
 
