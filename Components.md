@@ -63,9 +63,18 @@ The "submit_hello" component is type "submit", the "submit" type has the propert
 The "submit" component has also an "action" property. The action propety is used as action of the message for the node.
 
 So, on the click of the submit button, a message is sent to the node containing:
+* **recipient**: the node resource
 * **channel**: `client.to.node`
 * **action**: "function_hello",
-* ** 
-the state of the "input_hello" component is sent to the node.
+* **parameters**:
+  * **input_hello**: "new state of input_hello"
 
-The node 
+The node receives the message above and process it because it bound a function to channel "client.to.node" and action "function_hello". Inside the binded function the node can reply changing the state of the component on the client sending this message:
+* **recipient**: the client resource
+* **channel**: `node.to.client`
+* **action**: "setState"
+* **parameters**:
+  * **key**: "output_hello"
+  * **data**: "Message received"
+
+The client will then update the "output_hello" with the new state "Message received"
