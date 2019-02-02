@@ -78,3 +78,6 @@ The node receives the message above and process it because it bound a function t
   * **data**: "Message received"
 
 The client will then update the "output_hello" with the new state "Message received"
+
+# Next
+Now you are ready to setup your environment, check [how to get started](https://github.com/nileorg/nile-development/wiki/Get-started)!
