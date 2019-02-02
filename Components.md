@@ -7,6 +7,8 @@ In order to declar a component you need to define the following standard propert
 * **key**: the unique identifier of the component (between the components of the same node)
 * **data**: the initial state of the component
 
+For each type of components, a component can have additional properties.
+
 The type of the component is used to parse its data by the client into a specific UI.
 
 # State of component
@@ -31,6 +33,39 @@ A node publishes the following components
 ```json
 {
   "type": "input",
-  "name": "Hello"
+  "name": "Hello input",
+  "key": "input_hello",
+  "data": ""
+},
+{
+  "type": "output",
+  "name": "Hello output",
+  "key": "output_hello",
+  "data": ""
+},
+{
+  "type": "submit",
+  "name": "Hello send request",
+  "key": "submit_hello",
+  "parameters": ["input_hello"],
+  "action": "function_hello"
 }
 ```
+
+When the client parse this components into UI it will be presented something like this:
+
+[image]
+
+When the "input_hello" is filled with text its state updates.
+
+The "submit_hello" component is type "submit", the "submit" type has the property "parameters". It's an array that contains the keys of the componenets used as parameters in the request.
+
+The "submit" component has also an "action" property. The action propety is used as action of the message for the node.
+
+So, on the click of the submit button, a message is sent to the node containing:
+* **channel**: `client.to.node`
+* **action**: "function_hello",
+* ** 
+the state of the "input_hello" component is sent to the node.
+
+The node 
